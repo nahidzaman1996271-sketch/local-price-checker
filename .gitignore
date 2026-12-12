@@ -1,0 +1,4 @@
+bin/
+shops.txt
+prices.txt
+local-price-*.tmp
